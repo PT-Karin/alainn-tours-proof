@@ -1,0 +1,13 @@
+Alainn Tours - website design proof 1 (4 December 2026)
+
+How to host
+1. Upload this whole folder to your web space, for example as /alainn-tours/.
+2. Protect the folder with a password in your hosting control panel.
+3. Send the client the address of index.html.
+
+Notes
+- One HTML file per page. Pages are responsive: the same file shows desktop, tablet and phone layouts.
+- Photos and logos are in the img folder. Fonts load from Google Fonts, so the pages need an internet connection.
+- Every page carries a "noindex" tag and robots.txt blocks search engines.
+- Works in the proof: the menu button on small screens, question dropdowns, "Lire la suite", route map links.
+- Static in the proof: the photo lightbox, the homepage filter dropdowns, forms and links between pages.
