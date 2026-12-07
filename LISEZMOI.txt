@@ -11,3 +11,8 @@ Notes
 - Every page carries a "noindex" tag and robots.txt blocks search engines.
 - Works in the proof: the menu button on small screens, question dropdowns, "Lire la suite", route map links.
 - Static in the proof: the photo lightbox, the homepage filter dropdowns, forms and links between pages.
+
+Updated 7 December 2026
+- Footer: new "Nous contacter" block (Sligo and Edinburgh addresses, phone, e-mail) and links to all trips, group travel and the quote form. Items in [square brackets] are still to be supplied; the phone number is a sample.
+- Homepage slideshow: sailing boat photo removed.
+- Reviews: design unchanged; the final look depends on the settings of Reviewkit, the Trustpilot reviews plugin.
