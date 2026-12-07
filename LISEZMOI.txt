@@ -13,6 +13,6 @@ Notes
 - Static in the proof: the photo lightbox, the homepage filter dropdowns, forms and links between pages.
 
 Updated 7 December 2026
-- Footer: new "Nous contacter" block (Sligo and Edinburgh addresses, phone, e-mail) and links to all trips, group travel and the quote form. Items in [square brackets] are still to be supplied; the phone number is a sample.
+- Footer: new "Nous contacter" block (Sligo and Edinburgh addresses, phone, e-mail) and links to all trips, group travel and the quote form. The e-mail in [square brackets] is still to be supplied; the phone number is a sample; the Sligo address is to be confirmed by the client.
 - Homepage slideshow: sailing boat photo removed.
 - Reviews: design unchanged; the final look depends on the settings of Reviewkit, the Trustpilot reviews plugin.
