@@ -17,3 +17,6 @@ Updated 7 December 2026
 - Homepage slideshow: sailing boat photo removed.
 - Reviews: design unchanged; the final look depends on the settings of Reviewkit, the Trustpilot reviews plugin.
 - Phone: the sample French number was replaced on every page by the published Irish number; the quote and thank-you sidebars show one number.
+- Footer layout (final): four columns; contact details and newsletter on the right, each address on one line, phone and e-mail on one line; four partner logos under the link columns.
+- Homepage icon block: hidden on phones; on tablet and desktop each tile is a link with a hover state.
+- Header: "Voyager responsable" added to the top bar on desktop; on phones the white logo box now runs to the left edge.
