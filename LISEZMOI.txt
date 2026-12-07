@@ -13,6 +13,7 @@ Notes
 - Static in the proof: the photo lightbox, the homepage filter dropdowns, forms and links between pages.
 
 Updated 7 December 2026
-- Footer: new "Nous contacter" block (Sligo and Edinburgh addresses, phone, e-mail) and links to all trips, group travel and the quote form. The Sligo address, phone and e-mail are from the company's Google business listing and are to be confirmed by the client.
+- Footer: new "Nous contacter" block (Sligo and Edinburgh addresses, phone, e-mail) and links to all trips, group travel and the quote form. The Sligo address, phone (+353 (0)71 934 4287) and e-mail (info@alainntours.fr) are as published in the footer of the client's live site and are to be confirmed by the client.
 - Homepage slideshow: sailing boat photo removed.
 - Reviews: design unchanged; the final look depends on the settings of Reviewkit, the Trustpilot reviews plugin.
+- Phone: the sample French number was replaced on every page by the published Irish number; the quote and thank-you sidebars show one number.
