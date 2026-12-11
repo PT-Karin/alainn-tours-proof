@@ -5,7 +5,7 @@ Proof 1 stays at https://pt-karin.github.io/alainn-tours-proof/
 
 Notes
 - 21 pages, the same list as proof 1. Each page has three files: name.html (desktop, 1024px and wider), name-tablette.html (720 to 1023px) and name-mobile.html (below 720px). A small script opens the right one for the screen width, so always link to name.html.
-- Each layout is a copy of the matching board on the mockup canvas as it stood on 11 December 2026, after the Proof 2 feedback was applied.
+- Each page is the matching board from the mockup canvas, with its interactions: the homepage slideshow, the Ireland map, the menu button, dropdowns, "Lire la suite" and the photo lightbox work. support.js is the canvas runtime that runs them, as in the canvas's own HTML export.
 - Photos and logos are in the img folder. Fonts load from Google Fonts, so the pages need an internet connection.
 - Every page carries a "noindex" tag and the site's robots.txt blocks search engines.
-- Static in the proof: the homepage slideshow (first photo only), the interactive map, the menu button (the open menu has its own page), the photo lightbox, the dropdowns, forms and links between pages.
+- Static in the proof: forms and links between pages.
